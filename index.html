@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portiva Logistics</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body{
+    background:#0a1c2f;
+    color:#fff;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:rgba(0,0,0,0.6);
+    position:absolute;
+    width:100%;
+    z-index:10;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+}
+
+.logo img{
+    height:40px;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background:url("hero.jpg") center/cover no-repeat;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    padding:60px;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:linear-gradient(to left, rgba(10,28,47,0.95), transparent);
+}
+
+.hero-content{
+    position:relative;
+    max-width:500px;
+}
+
+.hero h1{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 30px;
+    background:#007bff;
+    border-radius:30px;
+    text-decoration:none;
+    color:#fff;
+}
+
+/* SERVICES */
+.services{
+    margin-top:-80px;
+    padding:20px;
+}
+
+.services-box{
+    background:#0d2a45;
+    border-radius:15px;
+    display:flex;
+    justify-content:space-around;
+    padding:25px;
+}
+
+.service{
+    text-align:center;
+    width:22%;
+}
+
+.service i{
+    font-size:30px;
+    margin-bottom:10px;
+    color:#4da6ff;
+}
+
+/* GALLERY */
+.gallery{
+    background:#eee;
+    padding:30px;
+    text-align:center;
+}
+
+.gallery h2{
+    color:#000;
+    margin-bottom:20px;
+}
+
+.images{
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px,1fr));
+    gap:10px;
+}
+
+.images img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+/* FORM */
+.form{
+    padding:30px;
+    background:#0a1c2f;
+    text-align:center;
+}
+
+.form-box{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.form input{
+    padding:12px;
+    width:180px;
+    border:none;
+    border-radius:6px;
+}
+
+.form button{
+    padding:12px 25px;
+    background:#007bff;
+    border:none;
+    border-radius:6px;
+    color:#fff;
+}
+
+/* FOOTER */
+footer{
+    background:#06131f;
+    padding:20px;
+    text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">
+        <img src="logo.png">
+    </div>
+
+    <ul>
+        <li><a href="#">الرئيسية</a></li>
+        <li><a href="#">خدماتنا</a></li>
+        <li><a href="#">أعمالنا</a></li>
+        <li><a href="#">طلب عرض سعر</a></li>
+        <li><a href="#">اتصل بنا</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>PORTIVA LOGISTICS</h1>
+        <p>التخليص الجمركي والنقل من جميع الموانئ<br>
+        بسرعة • أمان • احترافية</p>
+        <a href="#" class="btn">تواصل معنا الآن</a>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+    <div class="services-box">
+
+        <div class="service">
+            <i class="fa-solid fa-ship"></i>
+            <p>التخليص الجمركي</p>
+        </div>
+
+        <div class="service">
+            <i class="fa-solid fa-truck"></i>
+            <p>نقل الحاويات</p>
+        </div>
+
+        <div class="service">
+            <i class="fa-solid fa-warehouse"></i>
+            <p>خدمات الميناء</p>
+        </div>
+
+        <div class="service">
+            <i class="fa-solid fa-box"></i>
+            <p>إدارة الشحنات</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+    <h2>أعمالنا من أرض الواقع</h2>
+
+    <div class="images">
+        <img src="img1.jpg">
+        <img src="img2.jpg">
+        <img src="img3.jpg">
+        <img src="img4.jpg">
+        <img src="img5.jpg">
+        <img src="img6.jpg">
+        <img src="img7.jpg">
+        <img src="img8.jpg">
+        <img src="img9.jpg">
+        <img src="img10.jpg">
+        <img src="img11.jpg">
+        <img src="img12.jpg">
+        <img src="img13.jpg">
+        <img src="img14.jpg">
+        <img src="img15.jpg">
+    </div>
+</section>
+
+<!-- FORM -->
+<section class="form">
+    <h2>طلب عرض سعر</h2>
+
+    <div class="form-box">
+        <input type="text" placeholder="الاسم الكامل">
+        <input type="text" placeholder="رقم الهاتف">
+        <input type="text" placeholder="نوع الحاوية">
+        <input type="text" placeholder="عدد الحاويات">
+        <button>إرسال الطلب</button>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Portiva Logistics
+</footer>
+
+</body>
+</html>
